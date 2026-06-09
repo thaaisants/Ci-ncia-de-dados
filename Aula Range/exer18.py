@@ -1,0 +1,1 @@
+# 14. Tabuada Escolhida pelo Usuário Peça para o usuário digitar um número de 1 a 10. Use o for e o range() para exibir a tabuada desse número (de 1 a 10). Dica: O seu range deve ir de 1 a 11 para cobrir o multiplicador 10.

@@ -1,0 +1,1 @@
+# 12. Somatória de Ímpares Específicos calcule a soma de todos os números ímpares que são múltiplos de 3 no intervalo de 1 a 100. Dica: Verifique se o número atende a duas condições: % 2 != 0 e % 3 == 0 antes de somá-lo.

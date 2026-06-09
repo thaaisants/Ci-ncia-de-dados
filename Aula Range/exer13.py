@@ -1,0 +1,1 @@
+# 9. Alunos Aprovados Dada a lista de tuplas alunos = [("Ana", 8.5), ("Pedro", 5.0), ("Maria", 7.5), ("João", 6.0)], use o for para exibir o nome apenas dos alunos que tiraram nota maior ou igual a 7.0. Dica: Você pode desempacotar a tupla no próprio loop: for nome, nota in alunos:

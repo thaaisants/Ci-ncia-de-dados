@@ -1,0 +1,1 @@
+# 10. Invertendo Elementos Dada a lista cores = ["vermelho", "verde", "azul", "amarelo"], use o for para exibir as  cores na ordem inversa. Dica: Você pode usar a função reversed(cores) combinada com o seu loop for

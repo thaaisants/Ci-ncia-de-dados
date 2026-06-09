@@ -1,0 +1,1 @@
+# 19. Média de Notas com Validação Gere um loop que simule a leitura de 5 notas de um aluno (você pode usar uma lista ou gerar valores). Se alguma nota for menor que 0 ou maior que 10, exiba uma mensagem de "Nota Inválida" e ignore-a no cálculo da média. Dica: Use a palavra-chave 'continue' para saltar para a próxima iteração se a nota for inválida.

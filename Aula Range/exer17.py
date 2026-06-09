@@ -1,0 +1,1 @@
+# 13. Filtro de Idades (Maioridade) Crie um programa que simule a checagem de idades de 10 pessoas (gere idades aleatórias ou fictícias de 15 a 25 usando range). Diga quem está apto a dirigir (idade maior ou igual a 18)

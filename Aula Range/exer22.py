@@ -1,0 +1,1 @@
+# 18. Encontrando Números Primos Faça um programa que receba um número inteiro do usuário e use um loop for com range() para descobrir se ele é um número primo (divisível apenas por 1 e por ele mesmo). Dica: Conte quantas vezes o resto da divisão do número pelos números do range(1, numero + 1) dá zero. Se forem exatamente 2 vezes, ele é primo.

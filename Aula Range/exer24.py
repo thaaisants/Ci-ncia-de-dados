@@ -1,0 +1,1 @@
+# 20. Contador de Positivos, Negativos e Zeros Dado um intervalo de números gerado por range(-5, 6), use as condicionais para contar quantos números dessa sequência são positivos, quantos são negativos e quantos são exatamente zero. No final, exiba os três totais. Dica: Inicialize três contadores com zero antes do loop e incremente o correto dentro de cada bloco condicional

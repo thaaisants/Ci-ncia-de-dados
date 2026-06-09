@@ -1,0 +1,1 @@
+# 16. Analisador de Desempenho Faturamento Gere um range de faturamento fictício de uma loja durante 12 meses (use números de 1000 a 12000). Se o faturamento for menor que 5000, classifique como "Baixo". Entre 5000 e 9000, "Médio". Acima disso, "Alto". Dica: Utilize a estrutura if, elif e else para cobrir as três faixas de valores.

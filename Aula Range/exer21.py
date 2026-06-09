@@ -1,0 +1,1 @@
+# 17. O Jogo do "FizzBuzz" Um clássico de entrevistas: Percorra os números de 1 a 30. Se o número for divisível por 3, imprima "Fizz". Se for divisível por 5, imprima "Buzz". Se for divisível por ambos, imprima "FizzBuzz". Caso contrário, imprima o próprio número. Dica: Sempre teste primeiro a condição de ser divisível por ambos (3 e 5).

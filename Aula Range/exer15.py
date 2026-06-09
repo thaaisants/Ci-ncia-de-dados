@@ -1,0 +1,1 @@
+# 11. Pares e Ímpares no Intervalo Percorra os números de 1 a 20. Se o número for par, imprima "[Número] é PAR". Se for ímpar, imprima "[Número] é ÍMPAR". Dica: Use o operador de resto da divisão % 2 == 0 para descobrir se é par

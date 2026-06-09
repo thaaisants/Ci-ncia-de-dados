@@ -1,0 +1,1 @@
+# 15. Múltiplos de 4 ou 7? Percorra os números de 1 até 50. Se o número for múltiplo de 4, mostre "Plim". Se for múltiplo de 7, mostre "Plam". Se for dos dois ao mesmo tempo, mostre "PlimPlam". Dica: Teste a condição dupla (múltiplo de 4 E 7) no primeiro if usando o operador 'and'.
